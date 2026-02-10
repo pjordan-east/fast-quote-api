@@ -1,7 +1,6 @@
 # Fast Quote API
 
 A small example **Node.js/Express API** for generating parking quotes.  
-This repo demonstrates clean structure, basic validation and tests in a simple service.
 
 ## Tech Stack
 
